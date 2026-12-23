@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<form class="card" onsubmit="document.getElementById('status').textContent='Details validated successfully. This is a demonstration form, so no data is stored.'; this.reset(); return false;">
+<h1>Student Registration Form</h1>
+<label>Full name<input type="text" name="name" required></label>
+<label>Email<input type="email" name="email" required></label>
+<label>Phone number (10 digits)<input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" required></label>
+<label>Date of birth<input type="date" name="dob" required></label>
+<fieldset><legend>Gender</legend>
+<label><input type="radio" name="gender" value="male" required> Male</label>
+<label><input type="radio" name="gender" value="female"> Female</label>
+<label><input type="radio" name="gender" value="other"> Other</label></fieldset>
+<label>Course<select name="course" required><option value="">Select a course</option><option>BCA</option><option>B.Tech CSE</option><option>B.Sc IT</option></select></label>
+<button type="submit">Register</button>
+<p id="status" role="status"></p>
+</form>
+<section><h2>Student records</h2><table><tr><th>Name</th><th>Roll no.</th><th>Course</th></tr><tr><td>Aarav Sharma</td><td>101</td><td>BCA</td></tr><tr><td>Priya Patel</td><td>102</td><td>B.Tech CSE</td></tr><tr><td>Rohan Verma</td><td>103</td><td>B.Sc IT</td></tr></table></section>
+</main>
+</body>
+</html>
